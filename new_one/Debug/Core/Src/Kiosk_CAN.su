@@ -1,0 +1,6 @@
+../Core/Src/Kiosk_CAN.c:112:5:Get_CAN_Data	80	static
+../Core/Src/Kiosk_CAN.c:369:7:Sense_CAN_Bus	72	static
+../Core/Src/Kiosk_CAN.c:429:6:CAN_Takeover_CMD	16	static
+../Core/Src/Kiosk_CAN.c:435:6:Request_CAN_ID	40	static
+../Core/Src/Kiosk_CAN.c:450:6:ChargeMOS	56	static
+../Core/Src/Kiosk_CAN.c:479:6:DischargeMOS	56	static

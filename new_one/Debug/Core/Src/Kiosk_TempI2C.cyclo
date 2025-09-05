@@ -1,0 +1,5 @@
+../Core/Src/Kiosk_TempI2C.c:22:7:moving_average_filter	3
+../Core/Src/Kiosk_TempI2C.c:42:5:ConfigureMCP9808	2
+../Core/Src/Kiosk_TempI2C.c:65:6:ReadTempIT	2
+../Core/Src/Kiosk_TempI2C.c:84:6:HAL_I2C_MemRxCpltCallback	3
+../Core/Src/Kiosk_TempI2C.c:111:7:Get_Temp	4

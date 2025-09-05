@@ -1,0 +1,19 @@
+19:49:50 **** Incremental Build of configuration Debug for project new_one ****
+make -j4 all 
+arm-none-eabi-gcc -o "new_one.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Hp\Downloads\batteryPoint-amit_online_code - Copy\new_one\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="new_one.map" -Wl,--gc-sections -static -u_printf_float --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: new_one.elf
+ 
+arm-none-eabi-size  new_one.elf 
+arm-none-eabi-objdump -h -S new_one.elf  > "new_one.list"
+arm-none-eabi-objcopy  -O ihex new_one.elf  "new_one.hex"
+   text	   data	    bss	    dec	    hex	filename
+  84844	    560	  11320	  96724	  179d4	new_one.elf
+Finished building: default.size.stdout
+ 
+Finished building: new_one.hex
+ 
+Finished building: new_one.list
+ 
+
+19:49:51 Build Finished. 0 errors, 0 warnings. (took 1s.140ms)
+

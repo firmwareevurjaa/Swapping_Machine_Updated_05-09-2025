@@ -1,0 +1,4 @@
+../Core/Src/main.c:162:5:main	464	static
+../Core/Src/main.c:594:6:Print_Reset_Cause	8	static
+../Core/Src/main.c:620:6:SystemClock_Config	88	static
+../Core/Src/main.c:671:6:Error_Handler	4	static,ignoring_inline_asm

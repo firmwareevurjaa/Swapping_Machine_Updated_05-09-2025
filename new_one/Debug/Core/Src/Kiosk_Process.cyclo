@@ -1,0 +1,6 @@
+../Core/Src/Kiosk_Process.c:28:6:DoorLED_UpdateFunction_Fade	37
+../Core/Src/Kiosk_Process.c:277:6:DoorLED_UpdateFunction_Blink	28
+../Core/Src/Kiosk_Process.c:370:7:StringToFloat	5
+../Core/Src/Kiosk_Process.c:398:13:DegreeToRadian	1
+../Core/Src/Kiosk_Process.c:403:5:FloatToString	2
+../Core/Src/Kiosk_Process.c:419:7:Get_String_ID	15
